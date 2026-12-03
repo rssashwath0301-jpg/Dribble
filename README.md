@@ -218,8 +218,21 @@ PROGRAM :
 </html>
 ```
 OUTPUT:
+
+
+
+
 <img width="795" height="659" alt="image" src="https://github.com/user-attachments/assets/6cbe5960-aea2-4dd6-b816-d49e81c4c792" />
+
+
+
+
+
 <img width="788" height="662" alt="image" src="https://github.com/user-attachments/assets/aae7a0e0-44c3-41d9-b3da-0326b741ea7e" />
+
+
+
+
 
 RESULT:
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
